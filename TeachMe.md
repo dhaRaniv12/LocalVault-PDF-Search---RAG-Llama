@@ -37,7 +37,7 @@ This script handles the interactive part. It loads the database we built and let
 ---
 
 ## Prerequisites and Running
-- Install the required packages via standard python tooling: `PyPDF2`, `faiss-cpu`, `numpy` and the `ollama` python bindings using `pip install -r requirements.txt` and to install LLM models: **Embedding Model**: `ollama pull nomic-embed-text-v2-moe` & **Transformer Model**: `ollama pull llama3.2`
+- Install the required packages via standard python tooling: `PyPDF2`, `faiss-cpu`, `numpy` and the `ollama` python bindings using `pip install -r requirements.txt`
 - Ensure `ollama` is installed with `llama3.2` and `nomic-embed-text-v2-moe` models downloaded locally. Embedding Model:  `ollama pull nomic-embed-text-v2-moe` & Transformer Model: `ollama pull llama3.2`
 
 **Execution Order:**
